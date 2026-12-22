@@ -16,7 +16,6 @@ Também valem falhas na suíte `evaluations/` que possam causar efeitos reais a 
 ## Como reportar
 
 - **Canal preferido:** o recurso **"Report a vulnerability"** (GitHub Security Advisories) da aba *Security* deste repositório.
-- **Alternativa:** `<contato do mantenedor a definir antes da publicação>`.
 - **Não** abra issue pública com detalhes exploráveis.
 
 Inclua:
